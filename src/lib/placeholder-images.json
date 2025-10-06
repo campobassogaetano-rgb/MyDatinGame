@@ -1,0 +1,64 @@
+{
+  "placeholderImages": [
+    {
+      "id": "user-default",
+      "description": "Default user avatar",
+      "imageUrl": "https://images.unsplash.com/photo-1706002575635-7f4431cf2ce2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxwZXJzb24lMjBzaWxob3VldHRlfGVufDB8fHx8MTc1ODc4NDgwNHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "person silhouette"
+    },
+    {
+      "id": "system-announcer",
+      "description": "System announcer avatar",
+      "imageUrl": "https://firebasestorage.googleapis.com/v0/b/lettrix-duel-2-11861071-19ec6.firebasestorage.app/o/26.png?alt=media&token=2b3a3c7d-3228-4a9e-8c5f-93ac0ebaf4f6",
+      "imageHint": "golden crown"
+    },
+    {
+      "id": "lettrix-words-announcer",
+      "description": "Lettrix Words game announcer avatar",
+      "imageUrl": "https://firebasestorage.googleapis.com/v0/b/lettrix-duel-2-11861071-19ec6.firebasestorage.app/o/11zon_cropped.png?alt=media&token=5d8bee00-f0b3-4cd5-bf27-cffb5d7c2000",
+      "imageHint": "game logo"
+    },
+    {
+      "id": "marco-rossi",
+      "description": "Avatar for Marco Rossi",
+      "imageUrl": "https://images.unsplash.com/photo-1715029005043-e88d219a3c48?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxtYW4lMjBwb3J0cmFpdHxlbnwwfHx8fDE3NTg3MDg5NTd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "man portrait"
+    },
+    {
+      "id": "giulia-bianchi",
+      "description": "Avatar for Giulia Bianchi",
+      "imageUrl": "https://images.unsplash.com/photo-1714415182234-0672970be61a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8d29tYW4lMjBzbWlsaW5nfGVufDB8fHx8MTc1ODc1OTQxNHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "woman smiling"
+    },
+    {
+      "id": "luca-verdi",
+      "description": "Avatar for Luca Verdi",
+      "imageUrl": "https://images.unsplash.com/photo-1613419441661-6a5af1751d30?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHx5b3VuZyUyMG1hbnxlbnwwfHx8fDE3NTg3OTM2NTd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "young man"
+    },
+    {
+      "id": "anna-neri",
+      "description": "Avatar for Anna Neri",
+      "imageUrl": "https://images.unsplash.com/photo-1509783236416-c9ad59bae472?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8d29tYW4lMjBnbGFzc2VzfGVufDB8fHx8MTc1ODc3MDcwMnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "woman glasses"
+    },
+    {
+      "id": "alessandro-gialli",
+      "description": "Avatar for Alessandro Gialli",
+      "imageUrl": "https://images.unsplash.com/photo-1600080695930-6af670ad44fb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHx5b3VuZyUyMG1hbnxlbnwwfHx8fDE3NTg3OTM2NTd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "young man"
+    },
+    {
+      "id": "sofia-ricci",
+      "description": "Avatar for Sofia Ricci",
+      "imageUrl": "https://images.unsplash.com/flagged/photo-1559855603-ce4c8f480d76?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHx3b21hbiUyMHNtaWxpbmd8ZW58MHx8fHwxNzU4NzU5NDE0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "woman smiling"
+    },
+    {
+      "id": "elena-moretti",
+      "description": "Avatar for Elena Moretti",
+      "imageUrl": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHx3b21hbiUyMGdsYXNzZXN8ZW58MHx8fHwxNzU4OTgxNjY3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "woman glasses"
+    }
+  ]
+}

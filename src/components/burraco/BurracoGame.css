@@ -1,0 +1,285 @@
+.burraco-container {
+    width: 100vw;
+    height: 100vh;
+    background-color: #012A10; /* Verde più scuro e professionale */
+    background-image:
+        radial-gradient(at top left, rgba(255, 255, 255, 0.03), transparent 30%),
+        url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='100' height='100' viewBox='0 0 100 100'%3E%3Cg fill='%23003300' fill-opacity='0.4'%3E%3Crect x='0' y='0' width='100' height='100'/%3E%3C/g%3E%3C/svg%3E");
+    background-size: auto, 100px 100px;
+    overflow: hidden;
+    position: relative;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: 140px 1fr 140px;
+    grid-template-areas:
+        "north-west top north-east"
+        "left-area game-table right-area"
+        "south-west bottom south-east";
+    gap: 16px;
+    padding: 16px;
+    font-family: 'Helvetica Neue', sans-serif;
+}
+
+/* --- AREE GRIGLIA --- */
+.top-area { grid-area: top; display: flex; justify-content: center; align-items: flex-start; }
+.left-area { 
+    grid-area: left-area; 
+    display: flex; 
+    flex-direction: column;
+    align-items: flex-start; 
+    justify-content: center;
+    margin-left: -5rem;
+}
+.right-area { 
+    grid-area: right-area; 
+    display: flex; 
+    align-items: center; 
+    justify-content: flex-end; 
+    margin-right: -10rem;
+}
+.your-hand-container { 
+    grid-area: bottom; 
+    display: flex;
+    justify-content: center;
+    position: relative;
+    left: -16rem;
+}
+
+.north-west-area {
+    grid-area: north-west;
+}
+.player-panel-north {
+    width: 350px;
+    transform: translate(-7.5rem, 8.75rem);
+}
+
+.north-east-area {
+    grid-area: north-east;
+    display: flex;
+    justify-content: flex-end;
+}
+
+.game-table { 
+    grid-area: game-table; 
+    display: grid;
+    grid-template-columns: [melds-left] 1fr [center] auto [melds-right] 1fr;
+    grid-template-rows: 1fr;
+    gap: 24px;
+    align-items: center;
+}
+
+/* --- PANNELLI GIOCATORI --- */
+.player-panel {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 10px;
+    transition: all 0.3s ease;
+    background-color: transparent;
+    border: none;
+    box-shadow: none;
+}
+
+.player-panel.is-turn {
+    box-shadow: 0 0 25px rgba(255, 215, 0, 0.7) !important;
+}
+
+.player-panel-south { 
+    grid-area: south-west; 
+    flex-direction: row-reverse;
+    transform: translate(3.75rem, -2.5rem);
+}
+
+
+.player-panel-vertical {
+    flex-direction: column;
+    text-align: center;
+}
+
+.player-panel-east {
+    transform: translateX(25rem);
+}
+
+.player-panel-west {
+    transform: translateX(5rem);
+}
+
+.player-avatar-container { width: 50px; height: 50px; border-radius: 50%; overflow: hidden; border: 2px solid #ffd700; flex-shrink: 0; }
+.player-avatar { width: 100%; height: 100%; object-fit: cover; }
+.player-info { color: white; }
+.player-name { font-weight: bold; font-size: 1rem; }
+.player-score { font-size: 0.85rem; color: rgba(255, 255, 255, 0.7); }
+
+/* --- MANI DEGLI AVVERSARI --- */
+.opponent-hand-top, .opponent-hand-vertical { display: flex; }
+.opponent-hand-top { justify-content: center; }
+.opponent-hand-vertical { flex-direction: column; }
+
+.right-area .opponent-hand-top {
+    transform: rotate(90deg);
+}
+.left-area .opponent-hand-top {
+    transform: rotate(-90deg);
+}
+
+/* --- CARTE --- */
+.card {
+    width: 85px;
+    height: 120px;
+    background: linear-gradient(145deg, #f0e68c, #daa520);
+    border: 1px solid #b8860b;
+    border-radius: 6px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.2), inset 0 0 2px rgba(255,255,255,0.7);
+    font-weight: bold;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    user-select: none;
+}
+.card-back {
+    background: linear-gradient(145deg, #f0e68c, #daa520);
+    border: 2px solid #b8860b;
+}
+.card-back-design {
+    width: 100%;
+    height: 100%;
+    position: relative;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='20' height='20' viewBox='0 0 20 20'%3E%3Cpath d='M10 0 L12.5 5 L10 10 L7.5 5 Z M5 5 L7.5 10 L5 15 L2.5 10 Z M15 5 L17.5 10 L15 15 L12.5 10 Z' fill='%23b8860b' fill-opacity='0.4'/%3E%3C/svg%3E");
+}
+
+.card-top-left, .card-bottom-right { 
+    position: absolute; 
+    padding: 4px; 
+    line-height: 1; 
+    text-shadow: 0 0 1px rgba(0,0,0,0.1);
+}
+.card-top-left { top: 0; left: 0; }
+.card-bottom-right { bottom: 0; right: 0; transform: rotate(180deg); }
+.card-value { font-size: 1.8rem; }
+.card-suit { font-size: 1.5rem; }
+.card-center-suit { 
+    font-size: 3.5rem; 
+    text-align: center; 
+    margin: auto; 
+    text-shadow: 1px 1px 0 #b8860b, 2px 2px 3px rgba(0,0,0,0.3);
+}
+
+/* --- TAVOLO CENTRALE --- */
+.melds-area {
+    min-height: 110px;
+    border-radius: 8px;
+    padding: 8px;
+    display: flex;
+    gap: 16px;
+}
+
+.melds-left {
+    grid-column: 1;
+    justify-self: start;
+    margin-left: -8rem;
+}
+.melds-left .card, .melds-right .card {
+    width: 105px;
+    height: 150px;
+}
+.melds-left .meld-pile > .card:not(:first-child) {
+    margin-top: -115px;
+}
+
+
+.melds-right {
+    grid-column: 3;
+    justify-self: start;
+}
+.melds-right .meld-pile .card:not(:first-child) {
+    margin-top: -115px;
+}
+
+.center-deck-area {
+    grid-area: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 24px;
+    transform: translateY(-19rem);
+}
+.center-deck-area .card {
+    width: 105px;
+    height: 150px;
+}
+.deck-stack { display: flex; flex-direction: column; align-items: center; gap: 8px; }
+.deck-label { color: rgba(255, 255, 255, 0.6); font-size: 1rem; font-weight: bold; }
+
+/* --- MANO DEL GIOCATORE --- */
+
+.your-hand-rail { position: relative; height: 110px; }
+.your-hand-card-wrapper {
+    position: absolute;
+    bottom: 0;
+    transition: transform 0.2s ease;
+    cursor: pointer;
+}
+.your-hand-card-wrapper:hover {
+    transform: translateY(-20px) !important;
+    z-index: 100;
+}
+
+/* --- PANNELLI DI CONTROLLO E INFO --- */
+.game-actions-panel {
+    grid-area: south-west;
+    align-self: end;
+    justify-self: end;
+    display: flex;
+    gap: 8px;
+    margin-bottom: -70px; /* Sposta sopra il pannello del giocatore */
+    margin-right: -80px;
+}
+.bottom-right-panel {
+    grid-area: south-east;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: flex-end;
+}
+.pozzetti-info {
+    background-color: rgba(0,0,0,0.4);
+    padding: 8px 12px;
+    border-radius: 8px;
+    font-size: 0.9rem;
+    color: white;
+}
+.pozzetto-status { display: flex; align-items: center; gap: 8px; }
+.utility-buttons { display: flex; gap: 8px; }
+
+
+/* --- Stili per i bottoni --- */
+.root .game-actions-panel, .root .utility-buttons {
+    --button-bg: rgba(0, 0, 0, 0.4);
+    --button-bg-hover: rgba(0, 0, 0, 0.6);
+    --button-border: rgba(255, 255, 255, 0.2);
+    --button-text: white;
+}
+
+.button {
+    height: 50px;
+    width: 50px;
+    border-radius: 50%;
+    background-color: var(--button-bg);
+    border: 1px solid var(--button-border);
+    color: var(--button-text);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+.button:hover {
+    background-color: var(--button-bg-hover);
+    transform: scale(1.1);
+}
+.button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+    transform: none;
+}

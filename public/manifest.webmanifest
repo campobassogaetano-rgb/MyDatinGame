@@ -1,0 +1,21 @@
+{
+  "name": "GiocaConAmici.it - Social & Giochi Online",
+  "short_name": "GiocaConAmici",
+  "description": "La piattaforma social per giocare online con i tuoi amici. Sfida i tuoi amici a LettriX Words, Burraco e altri giochi. Chatta, crea gruppi e scala le classifiche.",
+  "icons": [
+    {
+      "src": "https://firebasestorage.googleapis.com/v0/b/lettrix-duel-2-11861071-19ec6.firebasestorage.app/o/icons%2Ficon-192x192.png?alt=media&token=5b265d9c-a193-4977-834c-6348b6f79758",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "https://firebasestorage.googleapis.com/v0/b/lettrix-duel-2-11861071-19ec6.firebasestorage.app/o/icons%2Ficon-512x512.png?alt=media&token=a8c50e18-4654-471a-9694-811c75249fce",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ],
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#18181b",
+  "theme_color": "#10b981"
+}

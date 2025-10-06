@@ -1,0 +1,110 @@
+
+{
+  "users": {
+    "user1": { "nickname": "marco_r", "profilePhoto": "https://images.unsplash.com/photo-1715029005043-e88d219a3c48?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxtYW4lMjBwb3J0cmFpdHxlbnwwfHx8fDE3NTg3MDg5NTd8MA&ixlib=rb-4.1.0&q=80&w=1080" },
+    "user2": { "nickname": "giulia_b", "profilePhoto": "https://images.unsplash.com/photo-1714415182234-0672970be61a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8d29tYW4lMjBzbWlsaW5nfGVufDB8fHx8MTc1ODc1OTQxNHww&ixlib=rb-4.1.0&q=80&w=1080" },
+    "user3": { "nickname": "luca_v", "profilePhoto": "https://images.unsplash.com/photo-1613419441661-6a5af1751d30?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHx5b3VuZyUyMG1hbnxlbnwwfHx8fDE3NTg3OTM2NTd8MA&ixlib=rb-4.1.0&q=80&w=1080" },
+    "user4": { "nickname": "anna_n", "profilePhoto": "https://images.unsplash.com/photo-1509783236416-c9ad59bae472?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8d29tYW4lMjBnbGFzc2VzfGVufDB8fHx8MTc1ODc3MDcwMnww&ixlib=rb-4.1.0&q=80&w=1080" },
+    "user5": { "nickname": "ale_gialli", "profilePhoto": "https://images.unsplash.com/photo-1600080695930-6af670ad44fb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHx5b3VuZyUyMG1hbnxlbnwwfHx8fDE3NTg3OTM2NTd8MA&ixlib=rb-4.1.0&q=80&w=1080" },
+    "user6": { "nickname": "sofia_r", "profilePhoto": "https://images.unsplash.com/flagged/photo-1559855603-ce4c8f480d76?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHx3b21hbiUyMHNtaWxpbmd8ZW58MHx8fHwxNzU4NzU5NDE0fDA&ixlib=rb-4.1.0&q=80&w=1080" },
+    "user7": { "nickname": "elena_m", "profilePhoto": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHx3b21hbiUyMGdsYXNzZXN8ZW58MHx8fHwxNzU4OTgxNjY3fDA&ixlib=rb-4.1.0&q=80&w=1080" }
+  },
+  "posts": [
+    {
+      "id": "user-post-1",
+      "userId": "user1",
+      "userName": "marco_r",
+      "userAvatar": "https://images.unsplash.com/photo-1715029005043-e88d219a3c48?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxtYW4lMjBwb3J0cmFpdHxlbnwwfHx8fDE3NTg3MDg5NTd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "postText": "Esplorando nuovi orizzonti oggi. Che panorama! 🏞️ #viaggi",
+      "privacy": "tutti",
+      "photo": "https://picsum.photos/seed/101/600/400",
+      "likers": ["user2", "user4"],
+      "commentsData": [
+        { "id": "c1", "userId": "user2", "userName": "giulia_b", "text": "Che posto magnifico!" }
+      ],
+      "views": 152
+    },
+    {
+      "id": "user-post-2",
+      "userId": "user2",
+      "userName": "giulia_b",
+      "userAvatar": "https://images.unsplash.com/photo-1714415182234-0672970be61a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8d29tYW4lMjBzbWlsaW5nfGVufDB8fHx8MTc1ODc1OTQxNHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "postText": "Un buon libro e un caffè, il pomeriggio perfetto. ☕📖 Avete consigli di lettura?",
+      "privacy": "tutti",
+      "likers": ["user1", "user3", "user5"],
+      "commentsData": [
+        { "id": "c2", "userId": "user4", "userName": "anna_n", "text": "Prova 'L'ombra del vento', non te ne pentirai!"},
+        { "id": "c3", "userId": "user1", "userName": "marco_r", "text": "Concordo, capolavoro!"}
+      ],
+      "views": 234
+    },
+    {
+      "id": "user-post-3",
+      "userId": "user3",
+      "userName": "luca_v",
+      "userAvatar": "https://images.unsplash.com/photo-1613419441661-6a5af1751d30?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHx5b3VuZyUyMG1hbnxlbnwwfHx8fDE3NTg3OTM2NTd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "postText": "Nuovo video sul mio canale! Parliamo di...",
+      "privacy": "tutti",
+      "videoUrl": "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
+      "likers": ["user1", "user6"],
+      "commentsData": [],
+      "views": 510
+    },
+     {
+      "id": "user-post-4",
+      "userId": "user4",
+      "userName": "anna_n",
+      "userAvatar": "https://images.unsplash.com/photo-1509783236416-c9ad59bae472?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8d29tYW4lMjBnbGFzc2VzfGVufDB8fHx8MTc1ODc3MDcwMnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "postText": "Passeggiata al parco oggi, l'autunno ha dei colori stupendi. 🍂",
+      "privacy": "tutti",
+      "photo": "https://picsum.photos/seed/102/600/400",
+      "likers": ["user1", "user2", "user5", "user6"],
+      "commentsData": [
+        { "id": "c4", "userId": "user5", "userName": "ale_gialli", "text": "Bellissima foto!" }
+      ],
+      "views": 312
+    },
+    {
+      "id": "user-post-5",
+      "userId": "user5",
+      "userName": "ale_gialli",
+      "userAvatar": "https://images.unsplash.com/photo-1600080695930-6af670ad44fb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHx5b3VuZyUyMG1hbnxlbnwwfHx8fDE3NTg3OTM2NTd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "postText": "Finalmente ho finito il mio ultimo progetto di programmazione. Che soddisfazione! 💻 #coding",
+      "privacy": "tutti",
+      "likers": ["user3"],
+      "commentsData": [
+          { "id": "c5", "userId": "user3", "userName": "luca_v", "text": "Grande! Facci vedere!" }
+      ],
+      "views": 98
+    },
+    {
+      "id": "user-post-6",
+      "userId": "user6",
+      "userName": "sofia_r",
+      "userAvatar": "https://images.unsplash.com/flagged/photo-1559855603-ce4c8f480d76?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHx3b21hbiUyMHNtaWxpbmd8ZW58MHx8fHwxNzU4NzU5NDE0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "postText": "Serata cinema a casa stasera. Qualche consiglio su un bel thriller?",
+      "privacy": "tutti",
+      "likers": ["user2", "user4"],
+      "commentsData": [],
+      "views": 180
+    },
+    {
+        "id": "user-post-7",
+        "userId": "user7",
+        "userName": "elena_m",
+        "userAvatar": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHx3b21hbiUyMGdsYXNzZXN8ZW58MHx8fHwxNzU4OTgxNjY3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+        "postText": "Il segreto per una vita felice? Un gatto che fa le fusa sulla pancia. 🐈❤️",
+        "privacy": "tutti",
+        "photo": "https://picsum.photos/seed/103/600/400",
+        "likers": ["user1", "user2", "user3", "user4", "user5", "user6"],
+        "commentsData": [
+            { "id": "c6", "userId": "user2", "userName": "giulia_b", "text": "Verissimo! ❤️" }
+        ],
+        "views": 450
+    }
+  ]
+}
+
+    
+
+    

@@ -1,0 +1,187 @@
+
+{
+  "levels": [
+    {
+      "level": 1,
+      "title_m": "Livello 1: A Coccinella",
+      "title_f": "Livello 1: A Coccinella",
+      "badgeUrl": "https://firebasestorage.googleapis.com/v0/b/lettrix-duel-2-11861071-19ec6.firebasestorage.app/o/1.png?alt=media&token=a3affd0f-94f0-4a9c-9ea0-31b27c7ec93a",
+      "badgeHint": "libro aperto"
+    },
+    {
+      "level": 2,
+      "title_m": "Livello 2: B Coniglio",
+      "title_f": "Livello 2: B Coniglio",
+      "badgeUrl": "https://firebasestorage.googleapis.com/v0/b/lettrix-duel-2-11861071-19ec6.firebasestorage.app/o/2.png?alt=media&token=591fc518-abc9-4e95-b257-3c08f954f08a",
+      "badgeHint": "lente ingrandimento"
+    },
+    {
+      "level": 3,
+      "title_m": "Livello 3: C Gufo",
+      "title_f": "Livello 3: C Gufo",
+      "badgeUrl": "https://firebasestorage.googleapis.com/v0/b/lettrix-duel-2-11861071-19ec6.firebasestorage.app/o/3.png?alt=media&token=0c984c43-252d-4433-b659-f8c47d3714f0",
+      "badgeHint": "mappa"
+    },
+    {
+      "level": 4,
+      "title_m": "Livello 4: D Panda",
+      "title_f": "Livello 4: D Panda",
+      "badgeUrl": "https://firebasestorage.googleapis.com/v0/b/lettrix-duel-2-11861071-19ec6.firebasestorage.app/o/4.png?alt=media&token=be2273d4-bb0b-4c22-820c-252749d4914e",
+      "badgeHint": "cestino lettere"
+    },
+    {
+      "level": 5,
+      "title_m": "Livello 5: E Koala",
+      "title_f": "Livello 5: E Koala",
+      "badgeUrl": "https://firebasestorage.googleapis.com/v0/b/lettrix-duel-2-11861071-19ec6.firebasestorage.app/o/5.png?alt=media&token=98924f48-0ffb-4aa9-935b-afd4c9959cce",
+      "badgeHint": "occhio attento"
+    },
+    {
+      "level": 6,
+      "title_m": "Livello 6: F Delfino",
+      "title_f": "Livello 6: F Delfino",
+      "badgeUrl": "https://firebasestorage.googleapis.com/v0/b/lettrix-duel-2-11861071-19ec6.firebasestorage.app/o/6.png?alt=media&token=b1fd9206-cfb3-48a6-aa41-510e86bca3ab",
+      "badgeHint": "freccia mirata"
+    },
+    {
+      "level": 7,
+      "title_m": "Livello 7: G Castoro",
+      "title_f": "Livello 7: G Castoro",
+      "badgeUrl": "https://firebasestorage.googleapis.com/v0/b/lettrix-duel-2-11861071-19ec6.firebasestorage.app/o/7.png?alt=media&token=b7126e7c-f8f2-43ac-865d-413e08998c51",
+      "badgeHint": "penna stilografica"
+    },
+    {
+      "level": 8,
+      "title_m": "Livello 8: H Aquila",
+      "title_f": "Livello 8: H Aquila",
+      "badgeUrl": "https://firebasestorage.googleapis.com/v0/b/lettrix-duel-2-11861071-19ec6.firebasestorage.app/o/8.png?alt=media&token=2762c2e4-dac8-4686-a2a0-be1cb534a1ab",
+      "badgeHint": "puzzle completato"
+    },
+    {
+      "level": 9,
+      "title_m": "Livello 9: I Lupo",
+      "title_f": "Livello 9: I Lupo",
+      "badgeUrl": "https://firebasestorage.googleapis.com/v0/b/lettrix-duel-2-11861071-19ec6.firebasestorage.app/o/9.png?alt=media&token=614ba1b1-4613-435d-93f9-ecd237c5524b",
+      "badgeHint": "freccia appuntita"
+    },
+    {
+      "level": 10,
+      "title_m": "Livello 10: L Volpe",
+      "title_f": "Livello 10: L Volpe",
+      "badgeUrl": "https://firebasestorage.googleapis.com/v0/b/lettrix-duel-2-11861071-19ec6.firebasestorage.app/o/10.png?alt=media&token=47eb020a-13e3-471a-b71d-037551d65ba6",
+      "badgeHint": "corona alloro"
+    },
+    {
+      "level": 11,
+      "title_m": "Livello 11: M Canguro",
+      "title_f": "Livello 11: M Canguro",
+      "badgeUrl": "https://firebasestorage.googleapis.com/v0/b/lettrix-duel-2-11861071-19ec6.firebasestorage.app/o/11.png?alt=media&token=ec8b213f-7773-4df0-aa98-dfc4a7d2b82a",
+      "badgeHint": "stella luminosa"
+    },
+    {
+      "level": 12,
+      "title_m": "Livello 12: N Tasso",
+      "title_f": "Livello 12: N Tasso",
+      "badgeUrl": "https://firebasestorage.googleapis.com/v0/b/lettrix-duel-2-11861071-19ec6.firebasestorage.app/o/12.png?alt=media&token=3a790f3f-66be-4a8e-8ca6-7338b72a282a",
+      "badgeHint": "zaino esploratore"
+    },
+    {
+      "level": 13,
+      "title_m": "Livello 13: J Iena",
+      "title_f": "Livello 13: J Iena",
+      "badgeUrl": "https://firebasestorage.googleapis.com/v0/b/lettrix-duel-2-11861071-19ec6.firebasestorage.app/o/13.jpg?alt=media&token=de6ad890-ace0-4aee-b116-ab4999db7b04",
+      "badgeHint": "chiave antica"
+    },
+    {
+      "level": 14,
+      "title_m": "Livello 14: K Jaguaro",
+      "title_f": "Livello 14: K Jaguaro",
+      "badgeUrl": "https://firebasestorage.googleapis.com/v0/b/lettrix-duel-2-11861071-19ec6.firebasestorage.app/o/14.jpg?alt=media&token=3a87d15c-8d92-4252-9e7b-ab5d65c0f72e",
+      "badgeHint": "biblioteca"
+    },
+    {
+      "level": 15,
+      "title_m": "Livello 15: O Pitone Reale",
+      "title_f": "Livello 15: O Pitone Reale",
+      "badgeUrl": "https://firebasestorage.googleapis.com/v0/b/lettrix-duel-2-11861071-19ec6.firebasestorage.app/o/15.png?alt=media&token=985c4a6f-0a9c-47f9-a606-f3c673efbcc8",
+      "badgeHint": "bussola"
+    },
+    {
+      "level": 16,
+      "title_m": "Livello 16: P Cervo",
+      "title_f": "Livello 16: P Cervo",
+      "badgeUrl": "https://firebasestorage.googleapis.com/v0/b/lettrix-duel-2-11861071-19ec6.firebasestorage.app/o/16.png?alt=media&token=78f0728d-e9ba-421b-b91b-4855d1803015",
+      "badgeHint": "lampada accesa"
+    },
+    {
+      "level": 17,
+      "title_m": "Livello 17: Q Coccodrillo",
+      "title_f": "Livello 17: Q Coccodrillo",
+      "badgeUrl": "https://firebasestorage.googleapis.com/v0/b/lettrix-duel-2-11861071-19ec6.firebasestorage.app/o/17.png?alt=media&token=f30d1977-4db6-4a23-80a8-f0f934d6b93d",
+      "badgeHint": "sigillo dorato"
+    },
+    {
+      "level": 18,
+      "title_m": "Livello 18: R Orso Bruno",
+      "title_f": "Livello 18: R Orso Bruno",
+      "badgeUrl": "https://firebasestorage.googleapis.com/v0/b/lettrix-duel-2-11861071-19ec6.firebasestorage.app/o/18.png?alt=media&token=540691fa-07c1-4164-933b-3099b67e4c7a",
+      "badgeHint": "lavagna"
+    },
+    {
+      "level": 19,
+      "title_m": "Livello 19: S Ippopotamo",
+      "title_f": "Livello 19: S Ippopotamo",
+      "badgeUrl": "https://firebasestorage.googleapis.com/v0/b/lettrix-duel-2-11861071-19ec6.firebasestorage.app/o/19.png?alt=media&token=f9ed5b96-16c4-4528-8750-724eb9dd3933",
+      "badgeHint": "scacchiera"
+    },
+    {
+      "level": 20,
+      "title_m": "Livello 20: T Scimpanzé",
+      "title_f": "Livello 20: T Scimpanzé",
+      "badgeUrl": "https://firebasestorage.googleapis.com/v0/b/lettrix-duel-2-11861071-19ec6.firebasestorage.app/o/20.png?alt=media&token=ebe4e972-db5b-43c9-a5a8-140baea84132",
+      "badgeHint": "trono"
+    },
+    {
+      "level": 21,
+      "title_m": "Livello 21: U Rinoceronte",
+      "title_f": "Livello 21: U Rinoceronte",
+      "badgeUrl": "https://firebasestorage.googleapis.com/v0/b/lettrix-duel-2-11861071-19ec6.firebasestorage.app/o/21.png?alt=media&token=0244c107-c3d2-482d-a83c-06877daa1c81",
+      "badgeHint": "sfera cristallo"
+    },
+    {
+      "level": 22,
+      "title_m": "Livello 22: V Squalo",
+      "title_f": "Livello 22: V Squalo",
+      "badgeUrl": "https://firebasestorage.googleapis.com/v0/b/lettrix-duel-2-11861071-19ec6.firebasestorage.app/o/22.png?alt=media&token=94c304c4-72db-4716-85da-a48f28cd6d31",
+      "badgeHint": "tavolozza colori"
+    },
+    {
+      "level": 23,
+      "title_m": "Livello 23: W Cobra",
+      "title_f": "Livello 23: W Cobra",
+      "badgeUrl": "https://firebasestorage.googleapis.com/v0/b/lettrix-duel-2-11861071-19ec6.firebasestorage.app/o/23.png?alt=media&token=e6da4c10-861f-4e43-8238-45289cfdf6b8",
+      "badgeHint": "arpa"
+    },
+    {
+      "level": 24,
+      "title_m": "Livello 24: X Leone",
+      "title_f": "Livello 24: X Leone",
+      "badgeUrl": "https://firebasestorage.googleapis.com/v0/b/lettrix-duel-2-11861071-19ec6.firebasestorage.app/o/24.png?alt=media&token=9a80919d-9461-4635-9da6-fc43be00c704",
+      "badgeHint": "libro sacro"
+    },
+    {
+      "level": 25,
+      "title_m": "Livello 25: Y Tigre",
+      "title_f": "Livello 25: Y Tigre",
+      "badgeUrl": "https://firebasestorage.googleapis.com/v0/b/lettrix-duel-2-11861071-19ec6.firebasestorage.app/o/25.png?alt=media&token=1220b2c7-e02d-4dcb-90a2-0b680c8a82d8",
+      "badgeHint": "bastone magico"
+    },
+    {
+      "level": 26,
+      "title_m": "Livello 26: Z Drago",
+      "title_f": "Livello 26: Z Drago",
+      "badgeUrl": "https://firebasestorage.googleapis.com/v0/b/lettrix-duel-2-11861071-19ec6.firebasestorage.app/o/26.png?alt=media&token=2b3a3c7d-3228-4a9e-8c5f-93ac0ebaf4f6",
+      "badgeHint": "medaglia oro"
+    }
+  ]
+}
